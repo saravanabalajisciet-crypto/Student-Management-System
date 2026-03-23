@@ -1,0 +1,35 @@
+[
+    {
+        "type": "RegularStudent",
+        "name": "Saranya",
+        "marks": [
+            100,
+            100,
+            100,
+            100,
+            100
+        ]
+    },
+    {
+        "type": "SportsStudent",
+        "name": "Arrthi",
+        "marks": [
+            100,
+            100,
+            100,
+            45,
+            100
+        ]
+    },
+    {
+        "type": "RegularStudent",
+        "name": "Saran",
+        "marks": [
+            100,
+            58,
+            45,
+            47,
+            100
+        ]
+    }
+]
