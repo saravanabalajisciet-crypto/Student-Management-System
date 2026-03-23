@@ -3,6 +3,7 @@
 🚀 Overview
 
 This project is a command-line based Student Management System built using Python, applying core Object-Oriented Programming (OOP) concepts. It allows users to manage student records, calculate averages, assign grades, and store data persistently.
+
 🎯 Features
 
 ➕ Add student details (name, marks, type)
